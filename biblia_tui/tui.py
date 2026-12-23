@@ -330,6 +330,7 @@ class App:
         height, width = self.screen.getmaxyx()
         available = max(1, height - 2)
         start = min(max(0, selected - available // 2), max(0, len(items) - available))
+        self.screen.erase()
         while True:
             height, width = self.screen.getmaxyx()
             available = max(1, height - 2)
