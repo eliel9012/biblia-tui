@@ -4,19 +4,11 @@ Leitor da Bíblia ACF rápido, focado e totalmente offline para o terminal.
 
 O **Bíblia TUI** abre uma interface de tela cheia controlada pelo teclado. Navegue pelos 66 livros, abra referências como `João 3:16`, pesquise em toda a Bíblia, mantenha um histórico e exporte trechos em Markdown.
 
-```text
-┌ Bíblia ACF ───────────────────────── João 3 ───────────────┐
-│                                                            │
-│  15  Para que todo aquele que nele crê não pereça...       │
-│                                                            │
-│  16  Porque Deus amou o mundo de tal maneira que deu...    │
-│                                                            │
-│  17  Porque Deus enviou o seu Filho ao mundo, não para...  │
-│                                                            │
-├────────────────────────────────────────────────────────────┤
-│ ←/→ capítulo  g referência  / busca  H histórico  ? ajuda  │
-└────────────────────────────────────────────────────────────┘
-```
+![João 3 aberto no versículo 16](screenshots/leitura.png)
+
+| Escolha do livro | Busca | Tema claro |
+| --- | --- | --- |
+| ![Lista de livros](screenshots/livros.png) | ![Resultados da busca por "graça e paz"](screenshots/busca.png) | ![Leitura no tema claro](screenshots/tema-claro.png) |
 
 ## Recursos
 
